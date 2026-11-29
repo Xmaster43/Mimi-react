@@ -27,7 +27,7 @@ export default function Navbar() {
       const userData = JSON.parse(storedUser);
       setUser(userData);
       setIsAdmin(userData.rolId === 2);
-      
+
     } else {
       setUser(null);
       setIsAdmin(false);
@@ -81,6 +81,17 @@ export default function Navbar() {
           >
             Reserva
           </NavLink>
+
+          {isAdmin && (
+            <NavLink
+              to="/admin/kafka"
+              className={({ isActive }) =>
+                `nav-link fs-5 ${isActive ? "fw-bold text-primary" : ""}`
+              }
+            >
+              <i className="bi bi-graph-up-arrow me-1"></i>Métricas
+            </NavLink>
+          )}
 
           {/* ÍCONO DE USUARIO */}
           <button

@@ -32,6 +32,19 @@ export const API_AUTH = buildServiceUrl(
   'http://localhost:8081/api/auth'
 );
 
+// AuditService (puerto 8090): auditoría + administración/métricas de Kafka
+export const API_AUDIT = buildServiceUrl(
+  'AUDIT',
+  '/api/audit',
+  'http://localhost:8090/api/audit'
+);
+
+export const API_KAFKA_ADMIN = buildServiceUrl(
+  'KAFKA_ADMIN',
+  '/api/kafka-admin',
+  'http://localhost:8090/api/kafka-admin'
+);
+
 export const API_USERS = buildServiceUrl(
   'USERS',
   '/api/users',

@@ -14,6 +14,7 @@ import Perfil from '../pages/Perfil'
 import MisReservas from '../pages/MisReservas';
 import ReservaDetalle from '../pages/ReservaDetalle';
 import ProtectedRoute from './ProtectedRoutes';
+import MetricasKafka from '../pages/MetricasKafka';
 
 
 
@@ -77,6 +78,14 @@ export default function AppRouter() {
             element={
               <ProtectedRoute redirectTo="/inicio">
                 <ReservaDetalle />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/admin/kafka"
+            element={
+              <ProtectedRoute allowedRoles={[2]} redirectTo="/inicio">
+                <MetricasKafka />
               </ProtectedRoute>
             }
           />
