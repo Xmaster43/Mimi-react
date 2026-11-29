@@ -203,7 +203,10 @@ export default function AdminPanel() {
           Panel de Administración
         </h1>
 
-        <div className="text-end mb-4">
+        <div className="d-flex justify-content-end gap-2 mb-4">
+          <button className="btn btn-outline-secondary" onClick={() => navigate("/admin/kafka")}>
+            <i className="bi bi-graph-up-arrow me-1"></i>Métricas de Kafka
+          </button>
           <button className="btn botonRosado" onClick={handleLogout}>
             Cerrar sesión
           </button>
@@ -479,7 +482,7 @@ export default function AdminPanel() {
               onChange={(e) =>
                 setEditingService({
                   ...editingService,
-                  precio: e.target.value === "" ? 0: Number(e.target.value)
+                  precio: e.target.value === "" ? 0 : Number(e.target.value)
                 })
               }
             />
