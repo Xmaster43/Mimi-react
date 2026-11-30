@@ -22,7 +22,12 @@ export default function ProductCard({ product }: Props) {
           src={imageUrl(product.imagen)}
           className="card-img-top fit contain"
           alt={product.nombre}
-          onError={(e) => (e.currentTarget.src = "/fallback.webp")}
+          loading="lazy"
+          onError={(e) => {
+            const img = e.currentTarget;
+            img.onerror = null; // corta el bucle
+            img.src = "/fallback.webp";
+          }}
         />
 
         <div className="card-body text-center d-flex flex-column">

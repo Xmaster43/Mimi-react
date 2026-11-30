@@ -29,7 +29,7 @@ function buildServiceUrl(
 export const API_AUTH = buildServiceUrl(
   'AUTH',
   '/api/auth',
-  'http://localhost:8081/api/auth'
+  'http://localhost:8085/api/auth'
 );
 
 // AuditService (puerto 8090): auditoría + administración/métricas de Kafka

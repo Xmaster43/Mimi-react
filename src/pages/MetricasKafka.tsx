@@ -231,7 +231,7 @@ export default function MetricasKafka() {
   };
 
   return (
-    <div className="home-fondo d-flex justify-content-center align-items-start py-5">
+    <div className="home-fondo py-5 px-3">
       <div className="cajita-fondo2 shadow-lg p-4 p-md-5" style={{ maxWidth: 1200 }}>
 
         {/* ===== Encabezado ===== */}
